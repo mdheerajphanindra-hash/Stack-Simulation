@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Stack Simulation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="container">
+    <h1>Stack Simulation</h1>
+
+    <section class="controls">
+      <input id="valueInput" placeholder="value to push" />
+      <button id="pushBtn">Push</button>
+      <button id="popBtn">Pop</button>
+      <button id="peekBtn">Peek</button>
+      <button id="clearBtn">Clear</button>
+      <button id="randomBtn">Randomize</button>
+      <button id="surpriseBtn"
+        style="background: linear-gradient(135deg, #FFD700, #FF8C00); box-shadow: 0 4px 15px rgba(255, 215, 0, 0.4);">Surprise
+        Box 🎁</button>
+      <div class="info">
+        <span>Size: <strong id="size">0</strong></span>
+        <span>Top: <strong id="top">—</strong></span>
+      </div>
+    </section>
+
+    <section class="visual">
+      <div id="stackContainer" class="stack-container" aria-live="polite"></div>
+    </section>
+
+    <section class="log">
+      <h2>Operation Log</h2>
+      <ul id="logList"></ul>
+    </section>
+
+    <footer class="note">Open this file in a browser or serve the `stack/` folder with a static server.</footer>
+  </main>
+
+  <script src="app_api.js"></script>
+</body>
+
+</html>
